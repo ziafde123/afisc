@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al-Farabi Islamic High School &amp; Colleges</title>
+<meta name="description" content="Al-Farabi Islamic High School &amp; Colleges, Al-Haider Campus, Islamabad. Play Group to Matric with Islamic values and modern education.">
+<meta name="theme-color" content="#12296e">
+<link rel="icon" href="assets/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f0;--card:#fff;--ink:#16213a;--mut:#5b6478;--navy:#12296e;--gold:#f0b400;--eb:#946500;--line:#e5dfd0;--ok:#1f7a4d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1524;--card:#18203a;--ink:#eef0f6;--mut:#a3abc0;--navy:#0a1226;--line:#2a3354;--eb:#f0b400;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1524;--card:#18203a;--ink:#eef0f6;--mut:#a3abc0;--navy:#0a1226;--line:#2a3354;--eb:#f0b400;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--navy);color:#fff;z-index:9}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;gap:10px;align-items:center;font:700 17px Fraunces,serif;text-decoration:none}
+.crest{width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:700 18px Fraunces,serif;flex:none}
+nav{display:flex;gap:2px;flex-wrap:wrap;justify-content:flex-end}
+nav a{padding:6px 10px;border-radius:8px;text-decoration:none;font-size:14px;color:#dfe4f2}
+nav a:hover,nav a.on{background:rgba(255,255,255,.12);color:#fff}
+.btn{display:inline-block;background:var(--gold);color:#12296e;font-weight:600;border:0;border-radius:10px;padding:11px 20px;cursor:pointer;text-decoration:none;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;border:1.5px solid currentColor;color:inherit}.btn.sm{padding:6px 12px;font-size:13px}.btn.red{background:#b3372f;color:#fff}
+.slider{position:relative;border-radius:18px;overflow:hidden;background:#0a1226;aspect-ratio:16/9;max-height:78vh;width:100%;box-shadow:0 14px 40px rgba(18,41,110,.25);outline-offset:3px}
+.sl-s{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s}.sl-s.on{opacity:1;visibility:visible}
+.sl-bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(28px) brightness(.55)}
+.sl-s img{position:relative;display:block;width:100%;height:100%;object-fit:contain}
+.sl-s figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 40px;background:linear-gradient(transparent,rgba(10,18,38,.88));color:#fff;font:600 18px Fraunces,Georgia,serif;text-align:center}
+.sl-b{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#12296e;font-size:28px;line-height:1;cursor:pointer;z-index:2;padding:0 0 3px}.sl-b:hover{background:#fff}.sl-b.prev{left:12px}.sl-b.next{right:12px}
+.sl-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;gap:8px;justify-content:center;z-index:2}.sl-dots button{width:10px;height:10px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer;transition:width .25s}.sl-dots .on{background:var(--gold);width:26px}
+.gt{cursor:pointer;transition:transform .2s,box-shadow .2s}.gt:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,41,110,.25)}
+.gmont{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 14px 40px rgba(18,41,110,.2)}
+.lb{position:fixed;inset:0;background:rgba(5,10,24,.94);z-index:20;display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 16px 24px}.lb.on{display:flex}
+.lb img{max-width:100%;max-height:78vh;border-radius:10px;object-fit:contain}.lb p{color:#fff;margin:14px 0 0;font-weight:600;text-align:center}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:50%;width:44px;height:44px;font-size:28px;cursor:pointer;line-height:1;padding:0 0 3px}.lb button:hover{background:rgba(255,255,255,.3)}
+.lbx{top:calc(12px + env(safe-area-inset-top,0px));right:14px}.lbp{left:12px;top:50%;transform:translateY(-50%)}.lbq{right:12px;top:50%;transform:translateY(-50%)}
+@media(max-width:780px){.slider{aspect-ratio:4/3}.sl-s figcaption{font-size:14px;padding:30px 14px 34px}.sl-b{width:36px;height:36px;font-size:22px}.lbp,.lbq{top:auto;bottom:14px;transform:none}}
+@media(prefers-reduced-motion:reduce){.sl-s{transition:none}}
+.hero.hs{background:linear-gradient(135deg,#fff8e1,#ffeaa8 55%,#f9d86f);color:#12296e}.hero.hs p{color:#2d3a63}.hero.hs .eyebrow{color:#7a5200}.hero.hs .btn{background:#12296e;color:#fff}.hero.hs .btn.ghost{background:transparent;color:#12296e;border:1.5px solid #12296e}.hero.hs .himg{width:100%;border-color:#12296e;box-shadow:0 18px 44px rgba(18,41,110,.3)}
+.band.alt{background:linear-gradient(135deg,#fff8e1,#ffeaa8 55%,#f9d86f);color:#12296e}.band.alt .card{background:rgba(255,255,255,.72)!important;border-color:rgba(18,41,110,.14)!important}.band.alt .card p{color:#2d3a63!important}.band.alt h2,.band.alt h3{color:#12296e}
+.sec.wrap{padding-left:20px;padding-right:20px}
+.hero.hs .himg{aspect-ratio:auto;height:auto;object-fit:contain}.hs .slider{aspect-ratio:16/10;border:4px solid var(--gold);border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.35)}.hero.hs .wrap{grid-template-columns:.9fr 1.1fr}
+.banner{background:#12296e}.banner img{display:block;width:100%;max-width:1440px;margin:0 auto;height:auto}
+.hero{background:linear-gradient(135deg,#12296e,#1d3f9e 60%,#3558b8);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(32px,5vw,54px)}.hero p{color:#dbe3f6;max-width:520px}
+.hero .himg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;border:4px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.35)}img.crest{object-fit:cover;background:#fff;border:2px solid var(--gold)}
+.sec{padding:56px 0}.sec h2{font-size:clamp(26px,3.5vw,36px)}
+.eyebrow{color:var(--eb);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 10px 30px rgba(20,38,75,.12);transform:translateY(-3px)}
+.stat{text-align:center}.stat b{display:block;font:700 34px Fraunces,serif;color:var(--eb)}
+.tag{display:inline-block;background:rgba(200,162,58,.18);color:var(--eb);border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+.mut{color:var(--mut)}.band{background:var(--navy);color:#fff}
+.avimg{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center 25%;border:2px solid var(--gold);margin-bottom:10px;display:block}.av{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#e9d58c);color:#12296e;display:grid;place-items:center;font:700 22px Fraunces,serif;margin-bottom:10px}
+.tile{aspect-ratio:4/3;border-radius:14px;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:600;font-size:14px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+textarea{min-height:100px}.err{color:#d2453b;font-size:13px;min-height:18px}.okm{color:var(--ok);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer}.tabs .on{background:var(--navy);color:#fff}
+footer{background:var(--navy);color:#cfd6ea;padding:52px 0 0;font-size:14px;border-top:4px solid var(--gold)}footer a{color:#fff;text-decoration:none}footer a:hover{color:var(--gold)}footer a.btn:hover{color:#12296e}footer a.btn.ghost:hover{color:#fff}.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.1fr;gap:32px;padding-bottom:36px}.fgrid h4{margin:0 0 12px;color:#fff;font:600 15px Fraunces,serif;letter-spacing:.04em}.fgrid>div>a:not(.btn){display:block;padding:3px 0}.fgrid p{margin:0 0 10px}.fmut{color:#aab4d0}.fbrand{display:flex;gap:10px;align-items:center;margin-bottom:12px}.fbrand b{color:#fff;font:700 17px Fraunces,serif;line-height:1.3}.fbar{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;font-size:13px;color:#aab4d0}.fbar .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}.fbar .wrap::before{content:""}.fbar .wrap span{text-align:center}.fbar .wrap a{justify-self:end}
+@media(max-width:780px){.fbar .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}.fbar .wrap::before{display:none}.fbar .wrap a{justify-self:center}}@media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:8}
+#app{animation:in .4s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:780px){.hero .wrap,.two{grid-template-columns:1fr}.hero .himg{margin-top:6px}.hero.hs .wrap{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.inner{--ibg:#ffffff;--tint:#f2f5fb;background:var(--ibg)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) body.inner{--ibg:#0f1524;--tint:#141c33}}
+:root[data-theme="dark"] body.inner{--ibg:#0f1524;--tint:#141c33}
+body.inner header{border-bottom:3px solid var(--gold)}
+body.inner #app>section:first-child.band.alt{background:linear-gradient(135deg,#0c1d4f,#12296e 60%,#1d3f9e);color:#fff;padding:64px 0 56px}
+body.inner #app>section:first-child .eyebrow{color:var(--gold)}
+body.inner #app>section:first-child h1{color:#fff;font-size:clamp(30px,4.5vw,46px)}
+body.inner #app>section:first-child p{color:#dbe3f6}
+body.inner .band.alt{background:var(--tint);color:var(--ink)}
+body.inner .band.alt h2,body.inner .band.alt h3{color:var(--ink)}
+body.inner .band.alt .card{background:var(--card)!important;border-color:var(--line)!important}
+body.inner .band.alt .card p{color:var(--mut)!important}
+body.inner .sec h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);margin-top:8px;border-radius:2px}
+body.inner #app>section:first-child h2::after{display:none}
+body.inner .card{border-top:3px solid var(--gold);border-radius:12px;box-shadow:0 2px 10px rgba(18,41,110,.06)}
+body.inner .tag{background:rgba(18,41,110,.08);color:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) body.inner .tag{background:rgba(240,180,0,.15);color:var(--gold)}}
+:root[data-theme="dark"] body.inner .tag{background:rgba(240,180,0,.15);color:var(--gold)}
+</style></head><body>
+<header><div class="bar"><a class="brand" href="#home"><img class="crest" src="" alt="" id="lg"><span id="bn"></span></a><nav id="nav"></nav></div></header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WA</a>
+<script>
+const SEED={
+site:{name:"Al-Farabi Islamic High School & Colleges",campus:"Al-Haider Campus",tagline:"Knowledge is power.",phone:"+92 345 5918337",email:"",address:"Shaheen Town Phase 1, Lehtrar Road, Islamabad",principal:"Kaleem Ullah",hours:"Summer: 7:30 am – 1:30 pm · Winter: 8:00 am – 2:00 pm",office:"10:00 am – 12:00 pm",map:"https://maps.app.goo.gl/39AECDhPbXy7ErZEA",msg:"Welcome to our school! We believe that education is the foundation of a successful future. Our aim is to provide quality education in a friendly, safe, and supportive environment where every student can learn, grow, and achieve their full potential.\n\nWe are committed to developing students’ knowledge, confidence, discipline, and moral values. We strongly believe that the success of every child depends on a strong partnership between school and parents. Your active involvement, continuous support, and communication play an important role in your child’s educational journey."},
+news:[
+{id:"n1",title:"Admissions open every March to April",cat:"Admissions",date:"2026-11-02",body:"Admissions are open in March and close in April for all classes except 9th and 10th. For 9th and 10th, please contact the school office. Parents are welcome to visit the campus or send an admission inquiry through this website."},
+{id:"n2",title:"Independence Day celebrated with national spirit",cat:"Events",date:"2026-08-14",body:"Students from all sections gathered on the school lawn in green and white, with flags, balloons and national songs, to celebrate the independence of Pakistan."},
+{id:"n3",title:"Inter-Branches Competition showcases young talent",cat:"Events",date:"2026-10-24",body:"Students from our branches took the stage with naats, speeches and performances. Teachers and parents applauded the confidence and preparation of every participant."},
+{id:"n4",title:"Excellence Award presented to Sir Zia Ullah",cat:"Achievements",date:"2026-10-10",body:"The management of Al-Farabi Islamic High School & Colleges presented the Excellence Award (as a Teacher) to Sir Zia Ullah in recognition of his dedication to our students."}],
+staff:[
+{id:"s0",name:"Kaleem Ullah",role:"Principal",qual:"",img:"principal"},
+{id:"s2",name:"Mam Noor ul Huda",role:"Administration, Admissions & Fee Office",qual:"BA, B.Ed. Oversees administrative control, the admission process and fee collection."},
+{id:"s3",name:"Mam Amna Suliman",role:"Teacher, Chemistry & Biology",qual:"BS Chemistry. Teaches Chemistry and Biology to classes 8th, 9th and 10th."},
+{id:"s4",name:"Mam Maimoona Munir",role:"Teacher, Mathematics",qual:"BS Mathematics. Teaches Mathematics to classes 8th, 9th and 10th and manages their monthly test preparation."},
+{id:"s5",name:"Mam Shagufta",role:"Teacher, Mathematics & Science",qual:"Teaches Mathematics to classes 4th to 7th, along with Science."},
+{id:"s1",name:"Sir Zia Ullah",role:"Teacher, Excellence Award winner",qual:"Honoured by the school management with the Excellence Award (as a Teacher)"}]};
+const IMG={"lab": "assets/lab.jpg", "day": "assets/day.jpg", "lawn": "assets/lawn.jpg", "gate": "assets/gate.jpg", "class": "assets/class.jpg", "stage": "assets/stage.jpg", "logo": "assets/logo.jpg"};
+IMG.principal="assets/principal.jpg";
+IMG.banner="assets/banner.jpg";
+IMG.g1="assets/g1.jpg";
+IMG.g2="assets/g2.jpg";
+IMG.g3="assets/g3.jpg";
+IMG.g4="assets/g4.jpg";
+IMG.g5="assets/g5.jpg";
+IMG.g6="assets/g6.jpg";
+IMG.montage="assets/montage.jpg";
+const SL=[["g3","Pre-Primary section, colourfully decorated"],["g1","Morning exercise on the school ground"],["g2","Morning assembly, seen from above"],["g5","Little learners in the Pre-Primary classroom"],["g4","Morning assembly line-up"],["g6","Awards ceremony on stage"]];
+const HS=[["banner","Al-Farabi Islamic High School, Alhaider Campus: Learn, Grow, Excel",1],...SL];
+const GAL=[["gate","Main gate"],["g3","Pre-Primary section"],["g1","Morning exercise"],["g2","Morning assembly, seen from above","center 62%"],["class","Classroom"],["g5","Pre-Primary classroom"],["lab","Science lab and multimedia room"],["g4","Morning assembly line-up"],["day","Independence Day celebration"],["lawn","School lawns and gardens"],["g6","Awards ceremony on stage"],["stage","Inter-Branches Competition"]];
+const slider=items=>`<div class="slider" tabindex="0" role="group" aria-roledescription="carousel" aria-label="School photo slider"><div class="sl-track">${items.map((g,i)=>`<figure class="sl-s${i?"":" on"}"${i?' aria-hidden="true"':""}><div class="sl-bg" style="background-image:url(${IMG[g[0]]})"></div><img src="${IMG[g[0]]}" alt="${g[1]}">${g[2]?"":`<figcaption>${g[1]}</figcaption>`}</figure>`).join("")}</div><button class="sl-b prev" aria-label="Previous photo">‹</button><button class="sl-b next" aria-label="Next photo">›</button><div class="sl-dots">${items.map((g,i)=>`<button aria-label="Photo ${i+1}"${i?"":' class="on"'}></button>`).join("")}</div></div>`;
+const gt=(g,i)=>`<div class="tile gt" role="button" tabindex="0" data-lb="${i}" aria-label="View photo: ${g[1]}" style="background-image:linear-gradient(transparent 55%,rgba(10,18,38,.8)),url(${IMG[g[0]]});background-position:${g[2]||"center"}">${g[1]}</div>`;
+let slT;
+function initSlider(){clearInterval(slT);document.querySelectorAll("#app .slider").forEach(el=>{const S=[...el.querySelectorAll(".sl-s")],D=[...el.querySelectorAll(".sl-dots button")];let i=0,paused=false;
+const go=n=>{i=(n+S.length)%S.length;S.forEach((x,k)=>{x.classList.toggle("on",k===i);x.setAttribute("aria-hidden",k!==i)});D.forEach((x,k)=>x.classList.toggle("on",k===i))};
+const rs=()=>{clearInterval(slT);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)slT=setInterval(()=>{if(!paused&&!document.hidden)go(i+1)},5000)};
+el.querySelector(".prev").onclick=()=>{go(i-1);rs()};el.querySelector(".next").onclick=()=>{go(i+1);rs()};D.forEach((d,k)=>d.onclick=()=>{go(k);rs()});
+let x0=null;el.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});el.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));rs()}x0=null});
+el.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){go(i-1);rs()}if(e.key==="ArrowRight"){go(i+1);rs()}});
+el.addEventListener("mouseenter",()=>paused=true);el.addEventListener("mouseleave",()=>paused=false);rs()})}
+const lb=document.createElement("div");lb.className="lb";lb.setAttribute("role","dialog");lb.setAttribute("aria-modal","true");lb.setAttribute("aria-label","Photo viewer");
+lb.innerHTML='<button class="lbx" aria-label="Close">×</button><button class="lbn lbp" aria-label="Previous photo">‹</button><img alt=""><p></p><button class="lbn lbq" aria-label="Next photo">›</button>';document.body.appendChild(lb);
+let li=0;const lbShow=n=>{li=(n+GAL.length)%GAL.length;const im=lb.querySelector("img");im.src=IMG[GAL[li][0]];im.alt=GAL[li][1];lb.querySelector("p").textContent=GAL[li][1]};
+const lbOpen=n=>{lbShow(n);lb.classList.add("on")},lbClose=()=>lb.classList.remove("on");
+lb.addEventListener("click",e=>{if(e.target.closest(".lbp"))lbShow(li-1);else if(e.target.closest(".lbq"))lbShow(li+1);else if(!e.target.closest("img"))lbClose()});
+document.addEventListener("click",e=>{const t=e.target.closest("[data-lb]");if(t)lbOpen(+t.dataset.lb)});
+document.addEventListener("keydown",e=>{if(lb.classList.contains("on")){if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbShow(li-1);if(e.key==="ArrowRight")lbShow(li+1)}else{const t=e.target.closest&&e.target.closest("[data-lb]");if(t&&(e.key==="Enter"||e.key===" ")){e.preventDefault();lbOpen(+t.dataset.lb)}}});
+const tile=(k,t)=>`<div class="tile" role="img" aria-label="${t}" style="background-image:linear-gradient(transparent 55%,rgba(10,18,38,.8)),url(${IMG[k]})">${t}</div>`;
+const DB={news:[],staff:[],site:[],inquiries:[]};let db=null,canEdit=false,tab="news",editId=null,pend=null,adminMsg="";
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const site=()=>({...SEED.site,...(DB.site[0]||{})});
+const news=()=>(DB.news.length?DB.news:SEED.news).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+const staff=()=>DB.staff.length?DB.staff:SEED.staff;
+const fmt=d=>{try{return new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}catch(e){return d}};
+const ini=n=>n.replace(/^(Dr|Mr|Ms|Mrs)\.?\s+/,"").split(" ").map(w=>w[0]).slice(0,2).join("");
+const PAGES=[["home","Home"],["about","About"],["academics","Academics"],["admissions","Admissions"],["faculty","Faculty"],["news","News"],["gallery","Gallery"],["resources","Resources"],["contact","Contact"]];
+const form=(type)=>`<form data-inq="${type}"><label>Your name</label><input name="name" required maxlength="80" autocomplete="name"><label>Email</label><input name="email" type="email" required maxlength="120" autocomplete="email"><label>Phone (optional)</label><input name="phone" maxlength="30" autocomplete="tel">${type==="Admission"?`<label>Grade applying for</label><select name="grade">${["Pre-Primary","Grade 1-3","Grade 4-6","Grade 7-9"].map(g=>`<option>${g}</option>`).join("")}</select>`:""}<label>Message</label><textarea name="msg" required maxlength="1000"></textarea><div class="err" role="alert"></div><button class="btn" type="submit">Send ${type==="Admission"?"admission inquiry":"message"}</button></form>`;
+const newsCard=n=>`<a class="card" style="display:block;text-decoration:none" href="#news-${esc(n.id)}"><span class="tag">${esc(n.cat)}</span><h3 style="margin-top:10px">${esc(n.title)}</h3><p class="mut" style="margin:0">${fmt(n.date)}</p></a>`;
+const art=["linear-gradient(135deg,#2b4c8c,#6e8fd0)","linear-gradient(135deg,#f0b400,#e9d58c)","linear-gradient(135deg,#1f7a4d,#6cc59a)","linear-gradient(135deg,#7b3fa0,#b68ad6)","linear-gradient(135deg,#b3372f,#e98a82)","linear-gradient(135deg,#12296e,#4a6aa8)"];
+const P={
+home:()=>{const s=site();return `<section class="hero hs"><div class="wrap"><div><span class="eyebrow">العلم قوة · Est. 2006 · ${esc(s.campus)}</span><h1>${esc(s.name)}</h1><p style="font-size:19px">${esc(s.tagline)} Islamic values and modern education, together, in a caring campus.</p><p><a class="btn" href="#admissions">Admission Info</a> <a class="btn ghost" href="#about" style="margin-left:8px">Discover our school</a></p></div><div class="hpic"><img class="himg" src="${IMG.banner}" alt="Al-Farabi Islamic High School, Alhaider Campus: Learn, Grow, Excel"></div></div></section>
+<section class="sec wrap"><div class="two"><div><span class="eyebrow">Principal’s welcome</span><h2>A school where every child belongs</h2><p style="white-space:pre-line">${esc(s.msg)}</p><div style="display:flex;gap:12px;align-items:center"><img class="avimg" style="width:72px;height:72px;margin:0" src="${IMG.principal}" alt="${esc(s.principal)}"><div><b>${esc(s.principal)}</b><br><span class="mut">Principal</span></div></div></div><div class="grid" style="align-content:start">${[["2006","School founded"],["2013","Al-Haider Campus"],["600+","Students"],["PG–10","Play Group to Matric"]].map(x=>`<div class="card stat"><b>${x[0]}</b>${x[1]}</div>`).join("")}</div></div></section>
+<section class="sec band alt"><div class="wrap"><h2>Featured facilities</h2><div class="grid">${[["Science Lab & Multimedia","A projector-equipped lab where students learn through experiments and videos."],["Green Campus","Spacious lawns, flower beds and shady trees around the classrooms."],["Assembly Lawn","Open ground for assemblies, sports and national-day events."],["Stage & Events","Annual functions and inter-branch competitions on our own stage."]].map(f=>`<div class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.15)"><h3>${f[0]}</h3><p style="margin:0;color:#cfd6ea">${f[1]}</p></div>`).join("")}</div></div></section>
+<section class="sec wrap"><div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:8px"><h2>Latest announcements</h2><a href="#news">All news →</a></div><div class="grid">${news().slice(0,3).map(newsCard).join("")}</div></section>
+<section class="sec band alt"><div class="wrap"><div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:8px"><h2>Campus life</h2><a href="#gallery">Full gallery →</a></div><div class="grid">${[["class","Our classrooms"],["lab","Science lab"],["day","Independence Day"]].map(g=>tile(g[0],g[1])).join("")}</div></div></section>`},
+about:()=>{const s=site();return `<div class="sec wrap"><span class="eyebrow">About us</span><h1>Our story</h1><p style="max-width:720px">${esc(s.name)} was established in 2006, and our ${esc(s.campus)}, the first campus, in 2013. We offer education from Play Group to Matric, with a Tarjuma class every morning. Our motto, knowledge is power, guides everything we do.</p><div class="grid" style="margin-top:24px"><div class="card"><h3>Vision</h3><p>To provide quality education and create a learning environment where every student develops knowledge, confidence, creativity, discipline, and strong moral values.</p></div><div class="card"><h3>School and parents</h3><p>We believe a child’s success depends on a strong partnership between school and parents.</p></div><div class="card"><h3>Islamic values</h3><p>A Tarjuma class every morning and a caring, disciplined campus help students grow in character.</p></div></div><h2 style="margin-top:40px">Principal’s message</h2><div class="card two" style="grid-template-columns:90px 1fr"><img class="avimg" style="width:80px;height:80px;margin:0" src="${IMG.principal}" alt="${esc(s.principal)}"><div><p style="white-space:pre-line">${esc(s.msg)}</p><b>${esc(s.principal)}</b></div></div><h2 style="margin-top:40px">Objectives</h2><div class="grid">${["Knowledge","Confidence and creativity","Discipline","Strong moral values"].map(o=>`<div class="card">${o}</div>`).join("")}</div></div>`},
+academics:()=>`<div class="sec wrap"><span class="eyebrow">Academics</span><h1>Academics: strong learning from Play Group to Matric</h1><p style="max-width:760px">At our Al-Haider Campus, every class from Play Group to Matric follows a structured, caring programme that builds knowledge, confidence, creativity and discipline. Each school day begins with a Tarjuma class, so Islamic values grow alongside modern subjects. Students of 8th to 10th are guided by subject teachers in Mathematics, Chemistry and Biology, with regular monthly tests to keep their preparation on track.</p><div class="grid">${[["All classes","Play Group to Matric","Every stage of schooling, from Play Group to Matric, at the Al-Haider Campus."],["Tarjuma class","Every morning","The school day begins with a Tarjuma class, as part of our Islamic education."],["Matric","9th and 10th","Admissions for 9th and 10th follow a separate schedule. Please contact the office."]].map(c=>`<div class="card"><span class="tag">${c[1]}</span><h3 style="margin-top:10px">${c[0]}</h3><p>${c[2]}</p></div>`).join("")}</div>
+<h2 style="margin-top:36px">Our approach</h2><p style="max-width:760px">We focus on knowledge, confidence, creativity, discipline and strong moral values, in a friendly, safe and supportive environment, and we work closely with parents.</p>
+<h2>Admissions</h2><div class="card"><table>${[["Admissions open","March"],["Admissions close","April"],["Not included","9th and 10th (please contact the office)"]].map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</table></div>
+<h2 style="margin-top:30px">School timings</h2><div class="card"><table>${[["Summer","7:30 am – 1:30 pm"],["Winter","8:00 am – 2:00 pm"],["Principal’s office","10:00 am – 12:00 pm"]].map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</table></div></div>`,
+admissions:()=>`<div class="sec wrap"><span class="eyebrow">Admissions</span><h1>Admissions: join the Al-Farabi family</h1><p style="max-width:760px">We welcome new students from Play Group to Matric. Admissions open in March and close in April for all classes except 9th and 10th, which follow a separate schedule. Send an inquiry using the form below, call the school, or visit the principal’s office between 10:00 am and 12:00 pm, and our team will guide you through the documents, fees and next steps.</p><div class="two"><div><div class="card"><h3>Classes</h3><p>Play Group to Matric.</p></div><div class="card" style="margin-top:14px"><h3>Admission dates</h3><p>Admissions open in March and close in April for all classes except 9th and 10th. For 9th and 10th, please contact the school office.</p></div><div class="card" style="margin-top:14px"><h3>Documents and fees</h3><p>Please contact the school office or send an inquiry and we will share the details.</p><button class="btn sm" data-dl="checklist">Download admission info</button></div></div><div class="card"><h3>Admission inquiry</h3>${form("Admission")}</div></div></div>`,
+faculty:()=>`<div class="sec wrap"><span class="eyebrow">Faculty & staff</span><h1>Faculty & staff: educators who care</h1><p style="max-width:760px">Our teachers and administrators are qualified, committed and close to the children they teach. From Play Group to Matric, they work together with parents to give every student attention, discipline and strong moral values. Meet some of the people who lead our classrooms and keep the school running smoothly.</p><div class="grid">${staff().map(t=>`<div class="card">${t.img?`<img class="avimg" src="${IMG[t.img]}" alt="${esc(t.name)}">`:`<div class="av">${esc(ini(t.name))}</div>`}<h3 style="margin:0">${esc(t.name)}</h3><b class="mut">${esc(t.role)}</b>${t.qual?`<p class="mut" style="margin:6px 0 0">${esc(t.qual)}</p>`:""}</div>`).join("")}</div></div>`,
+news:()=>`<div class="sec wrap"><span class="eyebrow">News & events</span><h1>News & events: life at Al-Farabi</h1><p style="max-width:760px">Read the latest notices, admission announcements, events and student achievements from Al-Farabi Islamic High School & Colleges, Al-Haider Campus. Check this page regularly for annual functions, competitions, national-day programmes and important updates for parents.</p><div class="grid">${news().map(newsCard).join("")}</div></div>`,
+gallery:()=>`<div class="sec wrap"><span class="eyebrow">Gallery</span><h1>Life at school</h1><img class="gmont" src="${IMG.montage}" alt="Our School in Action: Learn, Grow, Excel"><p class="mut" style="margin:22px 0 14px">Tap any photo to view it full size.</p><div class="grid">${GAL.map(gt).join("")}</div></div>`,
+resources:()=>`<div class="sec wrap"><span class="eyebrow">Resources</span><h1>Forms and documents</h1><div class="card">${[["checklist","Admission information","Dates and contact details"],["calendar","School timings","Summer and winter timings"]].map(d=>`<div class="row"><div><b>${d[1]}</b><br><span class="mut">${d[2]}</span></div><button class="btn sm" data-dl="${d[0]}">Download</button></div>`).join("")}</div></div>`,
+contact:()=>{const s=site();return `<div class="sec wrap"><span class="eyebrow">Contact</span><h1>Get in touch</h1><div class="two"><div><div class="card"><p><b>${esc(s.campus)}</b><br>${esc(s.address)}</p><p><b>Phone</b><br><a href="tel:${esc(s.phone.replace(/\s/g,""))}">${esc(s.phone)}</a></p>${s.email?`<p><b>Email</b><br><a href="mailto:${esc(s.email)}">${esc(s.email)}</a></p>`:""}<p><b>School timings</b><br>${esc(s.hours)}</p><p><b>Principal’s office</b><br>${esc(s.office)}</p><a class="btn sm" target="_blank" rel="noopener" href="${esc(s.map)}">Open in Google Maps</a></div></div><div class="card"><h3>Send a message</h3>${form("Contact")}</div></div></div>`},
+admin:()=>{if(!canEdit)return `<div class="sec wrap"><h1>Admin dashboard</h1><div class="card"><p>This area is for school administrators. Open this page while signed in to claude.ai with an account that has edit access to this site, then reload.</p></div></div>`;
+if(!db)return `<div class="sec wrap"><h1>Admin dashboard</h1><div class="card"><p>The site database is not available in this view.</p></div></div>`;
+const s=site(),tabs=[["news","News"],["staff","Staff"],["inq","Inquiries ("+DB.inquiries.length+")"],["site","School info"]];
+let b="";
+if(tab==="news")b=`<div class="card"><h3>Add news</h3><form data-add="news"><label>Title</label><input name="title" required maxlength="120"><label>Category</label><select name="cat"><option>Notice</option><option>Events</option><option>Achievements</option><option>Admissions</option></select><label>Body</label><textarea name="body" required></textarea><br><button class="btn">Publish</button></form></div><div class="card" style="margin-top:14px">${DB.news.length?"":`<p class="mut">Showing sample articles. Adding your first item replaces the samples.</p>`}${news().map(n=>`<div class="row"><span>${esc(n.title)}</span>${DB.news.length?`<button class="btn sm red" data-del="news/${n.id}">${pend==="news/"+n.id?"Confirm delete":"Delete"}</button>`:""}</div>`).join("")}</div>`;
+const ed=tab==="staff"?DB.staff.find(x=>x.id===editId):null;
+if(tab==="staff")b=`<div class="card"><h3>${ed?"Edit staff member":"Add staff member"}</h3><form data-add="staff"${ed?` data-upd="${esc(ed.id)}"`:""}><label>Name</label><input name="name" required maxlength="80" value="${esc(ed?ed.name:"")}"><label>Designation</label><input name="role" required maxlength="80" value="${esc(ed?ed.role:"")}"><label>Qualification and experience</label><textarea name="qual" maxlength="300">${esc(ed?ed.qual:"")}</textarea><br><button class="btn">${ed?"Save changes":"Add"}</button>${ed?` <button type="button" class="btn ghost" data-ec>Cancel</button>`:""}</form></div><div class="card" style="margin-top:14px">${DB.staff.length?"":`<p class="mut">These are the default staff entries shown on the site. To edit or delete them, first make the list editable.</p><p><button class="btn sm" data-imp>Make list editable</button></p>`}${staff().map(t=>`<div class="row"><span>${esc(t.name)} · ${esc(t.role)}</span>${DB.staff.length?`<span style="display:flex;gap:6px"><button class="btn sm" data-es="${esc(t.id)}">Edit</button><button class="btn sm red" data-del="staff/${esc(t.id)}">${pend==="staff/"+t.id?"Confirm delete":"Delete"}</button></span>`:""}</div>`).join("")}</div>`;
+if(tab==="inq")b=`<div class="card">${DB.inquiries.length?DB.inquiries.slice().sort((a,c)=>c.created-a.created).map(q=>`<div class="row" style="align-items:start"><div><b>${esc(q.name)}</b> <span class="tag">${esc(q.type)}</span>${q.grade?` <span class="mut">${esc(q.grade)}</span>`:""}<br><a href="mailto:${esc(q.email)}">${esc(q.email)}</a> ${esc(q.phone||"")}<br>${esc(q.msg)}<br><span class="mut">${new Date(q.created).toLocaleString()}</span></div><button class="btn sm red" data-del="inquiries/${q.id}">${pend==="inquiries/"+q.id?"Confirm delete":"Delete"}</button></div>`).join(""):`<p class="mut">No inquiries yet.</p>`}</div>`;
+if(tab==="site")b=`<div class="card"><form data-site>${[["name","School name"],["campus","Campus name"],["tagline","Tagline"],["principal","Principal"],["phone","Phone"],["email","Email (optional)"],["address","Address"],["hours","School timings"],["office","Principal’s office hours"],["map","Google Maps link"]].map(f=>`<label>${f[1]}</label><input name="${f[0]}" value="${esc(s[f[0]])}" ${f[0]==="email"?"":"required"}>`).join("")}<label>Principal’s message</label><textarea name="msg" required>${esc(s.msg)}</textarea><br><button class="btn">Save changes</button></form></div>`;
+return `<div class="sec wrap"><h1>Admin dashboard</h1><div class="tabs">${tabs.map(t=>`<button data-tab="${t[0]}" class="${tab===t[0]?"on":""}">${t[1]}</button>`).join("")}</div>${adminMsg?`<p class="okm" role="status">${esc(adminMsg)}</p>`:""}${b}</div>`}};
+function bandify(){const r=document.querySelector("#app>.sec.wrap");if(!r||!r.firstElementChild||!r.firstElementChild.classList.contains("eyebrow"))return;
+const kids=[...r.children],head=[];let i=0;
+while(i<kids.length&&(kids[i].classList.contains("eyebrow")||kids[i].tagName==="H1"))head.push(kids[i++]);
+if(i<kids.length&&kids[i].tagName==="P"&&head.some(x=>x.tagName==="H1"))head.push(kids[i++]);
+const groups=[head];let cur=[];for(;i<kids.length;i++){if(kids[i].tagName==="H2"&&cur.length){groups.push(cur);cur=[]}cur.push(kids[i])}if(cur.length)groups.push(cur);
+const f=document.createDocumentFragment();
+groups.forEach((g,k)=>{const sec=document.createElement("section");sec.className="sec"+(k%2?"":" band alt");const w=document.createElement("div");w.className="wrap";g.forEach(n=>w.appendChild(n));if(w.firstElementChild&&k)w.firstElementChild.style.marginTop="0";sec.appendChild(w);f.appendChild(sec)});
+r.replaceWith(f)}
+function render(){const h=(location.hash||"#home").slice(1)||"home",s=site();let k=h,html;
+if(h.startsWith("news-")){const n=news().find(x=>x.id===h.slice(5));html=n?`<div class="sec wrap" style="max-width:760px"><a href="#news">← All news</a><p><span class="tag">${esc(n.cat)}</span> <span class="mut">${fmt(n.date)}</span></p><h1>${esc(n.title)}</h1><p style="font-size:18px">${esc(n.body)}</p></div>`:P.news();k="news"}
+else html=(P[h]||P.home)();
+$("#app").innerHTML=html;document.body.classList.toggle("inner",k!=="home");initSlider();lbClose();bandify();$("#bn").textContent=s.name;$("#lg").src=IMG.logo;document.title=s.name;
+$("#nav").innerHTML=PAGES.map(p=>`<a href="#${p[0]}" class="${p[0]===k?"on":""}">${p[1]}</a>`).join("");
+$("#foot").innerHTML=`<div class="wrap fgrid"><div><div class="fbrand"><img class="crest" src="${IMG.logo}" alt=""><b>${esc(s.name)}</b></div><p class="fmut">${esc(s.tagline)} Islamic values and modern education from Play Group to Matric, at the ${esc(s.campus)}.</p><p style="font-size:22px;color:#f0b400;margin:0">العلم قوة</p></div><div><h4>Quick links</h4>${[["about","About us"],["academics","Academics"],["admissions","Admissions"],["faculty","Faculty and staff"],["news","News and events"],["gallery","Gallery"]].map(l=>`<a href="#${l[0]}">${l[1]}</a>`).join("")}</div><div><h4>Contact us</h4><p>${esc(s.campus)}<br>${esc(s.address)}</p><p><a href="tel:${esc(s.phone.replace(/\s/g,""))}">${esc(s.phone)}</a>${s.email?`<br><a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:""}</p><p class="fmut">${esc(s.hours)}<br>Principal’s office: ${esc(s.office)}</p></div><div><h4>Admissions</h4><p class="fmut">Open every March to April for all classes except 9th and 10th.</p><a class="btn sm" href="#admissions">Admission info</a> <a class="btn sm ghost" style="margin-top:8px" target="_blank" rel="noopener" href="${esc(s.map)}">Get directions</a></div></div><div class="fbar"><div class="wrap"><span>© 2026 ${esc(s.name)}. All rights reserved.</span></div></div>`;
+$("#wa").href="https://wa.me/"+s.phone.replace(/\D/g,"");window.scrollTo(0,0)}
+const DL={checklist:["admission-info.txt","ADMISSION INFORMATION\nAl-Farabi Islamic High School & Colleges, Al-Haider Campus\nClasses: Play Group to Matric\nAdmissions open: March. Close: April (all classes except 9th and 10th).\nFor 9th and 10th, contact the school office.\nPhone: +92 345 5918337\nShaheen Town Phase 1, Lehtrar Road, Islamabad"],calendar:["school-timings.txt","SCHOOL TIMINGS\nSummer: 7:30 am - 1:30 pm\nWinter: 8:00 am - 2:00 pm\nPrincipal office: 10:00 am - 12:00 pm"]};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+document.addEventListener("click",async e=>{const t=e.target.closest("[data-dl],[data-del],[data-tab],[data-es],[data-ec],[data-imp]");if(!t)return;adminMsg="";if(!t.dataset.del)pend=null;
+if(t.dataset.tab){tab=t.dataset.tab;editId=null;render()}
+if(t.dataset.es){editId=t.dataset.es;render();window.scrollTo(0,0)}
+if("ec" in t.dataset){editId=null;render()}
+if("imp" in t.dataset){try{for(const s of SEED.staff){await db.collection("staff").doc(s.id).set(s)}}catch(x){adminMsg="Could not make the list editable. Please try again.";render()}}
+if(t.dataset.dl){const f=DL[t.dataset.dl];try{const d=await claude.use("downloads");if(!d)throw 0;await d.save({filename:f[0],data:f[1]})}catch(x){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([f[1]],{type:"text/plain"}));a.download=f[0];document.body.appendChild(a);a.click();a.remove()}}
+if(t.dataset.del){if(pend!==t.dataset.del){pend=t.dataset.del;render();return}pend=null;try{await db.doc(t.dataset.del).delete();adminMsg="Deleted."}catch(x){adminMsg="Could not delete: "+((x&&(x.code||x.message))||"please try again.")}render()}});
+document.addEventListener("submit",async e=>{const f=e.target;e.preventDefault();const v=Object.fromEntries(new FormData(f)),er=f.querySelector(".err");
+try{if(f.dataset.inq){if(!/^\S+@\S+\.\S+$/.test(v.email))return er.textContent="Please enter a valid email address.";if(v.msg.trim().length<10)return er.textContent="Please write at least 10 characters.";
+if(!db){const m=[`*${f.dataset.inq} inquiry*`,`Name: ${v.name}`,`Email: ${v.email}`,v.phone?`Phone: ${v.phone}`:"",v.grade?`Grade: ${v.grade}`:"",`Message: ${v.msg}`].filter(Boolean).join("\n");window.open("https://wa.me/"+site().phone.replace(/\D/g,"")+"?text="+encodeURIComponent(m),"_blank","noopener");f.innerHTML=`<p class="okm">Thank you, ${esc(v.name)}. WhatsApp has opened with your message. Please press Send there to complete your inquiry.</p>`;return}
+const me=await (await claude.use("user")).id();await db.doc("inquiries/"+me).set({...v,type:f.dataset.inq,created:Date.now()});f.innerHTML=`<p class="okm">Thank you, ${esc(v.name)}. Your message has been received and our team will reply within two working days.</p>`}
+else if(f.dataset.upd){const old=DB.staff.find(x=>x.id===f.dataset.upd)||{};const {id:_i,...rest}=old;await db.collection("staff").doc(f.dataset.upd).set({...rest,...v});editId=null;render()}
+else if(f.dataset.add){const id=uid(),c=f.dataset.add;await db.collection(c).doc(id).set(c==="news"?{...v,date:new Date().toISOString().slice(0,10)}:v);f.reset()}
+else if("site" in f.dataset){await db.collection("site").doc("main").set(v);adminMsg="School information saved.";render()}}catch(x){if(er)er.textContent="Something went wrong. Please try again.";else{adminMsg="Could not save changes. Please try again.";render()}}});
+addEventListener("hashchange",render);render();
+(async()=>{try{const u=await claude.use("user");canEdit=!!(u&&u.canEdit())}catch(e){}
+try{db=await claude.use("db")}catch(e){}
+if(db){const subs=["news","staff","site"].concat(canEdit?["inquiries"]:[]);subs.forEach(c=>db.collection(c).onSnapshot(s=>{DB[c]=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{}))}render()})();
+</script></body></html>
