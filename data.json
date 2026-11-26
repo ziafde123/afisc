@@ -1,0 +1,163 @@
+{
+ "news": [],
+ "staff": [
+  {
+   "id": "s0",
+   "name": "Kaleem Ullah",
+   "role": "Principal",
+   "qual": "",
+   "img": "principal"
+  },
+  {
+   "id": "s2",
+   "name": "Noor ul Huda",
+   "role": "Administration",
+   "qual": ""
+  },
+  {
+   "id": "s4",
+   "name": "Maimoona Munir",
+   "role": "Teacher",
+   "qual": "BS Mathematics"
+  },
+  {
+   "id": "s3",
+   "name": "Amna Suliman",
+   "role": "Teacher",
+   "qual": "BS Chemistry, B.Ed"
+  },
+  {
+   "id": "t3",
+   "name": "Noor Fatima",
+   "role": "Teacher",
+   "qual": "BS Physics"
+  },
+  {
+   "id": "t4",
+   "name": "Samrya Sadaf",
+   "role": "Teacher",
+   "qual": "BS Computer Science"
+  },
+  {
+   "id": "t5",
+   "name": "Aqsa Khaliq",
+   "role": "Teacher",
+   "qual": "MA Urdu, B.Ed"
+  },
+  {
+   "id": "t6",
+   "name": "Nosheen Naz",
+   "role": "Teacher",
+   "qual": "BBA"
+  },
+  {
+   "id": "t7",
+   "name": "Shazia Zia",
+   "role": "Teacher",
+   "qual": "BS English"
+  },
+  {
+   "id": "t8",
+   "name": "Fozia Zia",
+   "role": "Teacher",
+   "qual": "BS English"
+  },
+  {
+   "id": "t9",
+   "name": "Shumaila Bibi",
+   "role": "Teacher",
+   "qual": "MA Islamic Studies"
+  },
+  {
+   "id": "t10",
+   "name": "Rabia Arshad",
+   "role": "Teacher",
+   "qual": "MSc"
+  },
+  {
+   "id": "t11",
+   "name": "Bushra Zafar",
+   "role": "Teacher",
+   "qual": "BS Computer Science"
+  },
+  {
+   "id": "t12",
+   "name": "Anum Munir",
+   "role": "Teacher",
+   "qual": "BSc, B.Ed"
+  },
+  {
+   "id": "t13",
+   "name": "Fatima Nafees",
+   "role": "Teacher",
+   "qual": "BS International Relations"
+  },
+  {
+   "id": "t14",
+   "name": "Saira Malik",
+   "role": "Teacher",
+   "qual": "BS Mathematics"
+  },
+  {
+   "id": "t15",
+   "name": "Sana Iqbal",
+   "role": "Teacher",
+   "qual": "BSc, M.Ed"
+  },
+  {
+   "id": "t16",
+   "name": "Iffat Saeed",
+   "role": "Teacher",
+   "qual": "M.Phil"
+  },
+  {
+   "id": "t17",
+   "name": "Mehwish Bibi",
+   "role": "Teacher",
+   "qual": "BA Islamic Studies"
+  },
+  {
+   "id": "t18",
+   "name": "Hafsa Naz",
+   "role": "Teacher",
+   "qual": "BS Education"
+  },
+  {
+   "id": "t19",
+   "name": "Afshan Kanwal",
+   "role": "Teacher",
+   "qual": "MSc Economics"
+  },
+  {
+   "id": "t20",
+   "name": "Laiba",
+   "role": "Teacher",
+   "qual": "MSc Zoology"
+  },
+  {
+   "id": "t21",
+   "name": "Dua Zahra",
+   "role": "Teacher",
+   "qual": "BS English"
+  },
+  {
+   "id": "t22",
+   "name": "Riffat Naveed",
+   "role": "Teacher",
+   "qual": "BA"
+  },
+  {
+   "id": "s5",
+   "name": "Shagufta",
+   "role": "Teacher",
+   "qual": "B.Com"
+  },
+  {
+   "id": "t24",
+   "name": "Fasheen Masood",
+   "role": "Teacher",
+   "qual": "B.Com"
+  }
+ ],
+ "site": []
+}
